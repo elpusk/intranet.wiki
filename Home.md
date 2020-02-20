@@ -1,1 +1,4 @@
-Welcome to the intranet wiki!
+안녕하세요. 엘퍼스크입니다.
+
+항목
+   *  [[중요한 정보 입력 기기]] 추천 기능.
