@@ -9,7 +9,7 @@
     * "elpusk.device" 아래는 호스트와 인터페이스를 namespace 로.
       1. USB 는 "usb" namespace 로. : 예) "elpusk.device.usb"
          * USB HID 장비는 "hid" namespace 로. 예) 장비 모델명이 LPU-207 이면 "elpusk.device.usb.hid.lpu_207"
-         * vendor defined USB 는 "vendor" namespace 로. 예) 장비 모델명이 TEST-789 이면 "elpusk.device.usb.vendor.TEST-789"
+         * vendor defined USB 는 "vendor" namespace 로. 예) 장비 모델명이 TEST-789 이면 "elpusk.device.usb.vendor.TEST_789"
       2. RS232 는 "rs232" namespace 로. : 예) "elpusk.device.rs232"
       3. Bluetooth 는 "bluetooth" namespace 로. : 예) "elpusk.device.bluetooth"
       4. 호스트가 없는 장비는 "standalone" namespace 로. : 예) "elpusk.device.standalone"
