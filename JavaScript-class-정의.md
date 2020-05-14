@@ -1,7 +1,7 @@
 * 정의는 아래 와 같이
 
 ```js
-(function (windows, undefined) {
+(function (window, undefined) {
     "use strict";
 
     var _elpusk = window.elpusk;
