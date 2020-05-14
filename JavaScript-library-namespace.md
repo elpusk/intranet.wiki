@@ -23,7 +23,7 @@
 
   * coffee framework 라이브러리는
 ```js
-(function (windows, undefined) {
+(function (window, undefined) {
     //create namespace
     let _elpusk = window.elpusk;
 
@@ -45,6 +45,6 @@
     //some function is exported.
 
     window.elpusk = _elpusk;
-}(window))
+}(window));
 
 ```
