@@ -7,6 +7,7 @@
 - 예제소스 코드는 example. (dot 포함)으로 시작.
 - Library는 library.(dot 포함)으로 시작.
 - Java script library는 library.js. (dot 포함)으로 시작.
+- software source code 는 code.(dot 포함)으로 시작. 다음은 장비명 추가.(ex lpu237 software source code 는 code.lpu237. 로 시작.)
 
 # 기등록 repositories( 2022.12.19 )
 - code_tools
