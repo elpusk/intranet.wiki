@@ -16,5 +16,7 @@
    3. [[JavaScript class 상속]] 포맷.( ECMA스크립트 표준5 기준 )
 * Windows
    1. [[Windows folders]] 사용 규칙.( 현재 버전 Windows7, 8, 10, 11의 32 bits, 64 bits 에 만 적용. )
+* SBOM 생성
+   1. vc++ build system, open source library 를 수동 설치 후, static library 로 사용하는 경우 [[vc++ static lib SBOM]] page 에 의해
 * 기타
    1. [[여러가지 설정 방법들]]
