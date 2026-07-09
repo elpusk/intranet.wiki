@@ -1,5 +1,7 @@
 # vs2022 + static 3'th part lib + ms builer + syft.exe
-이 경우 [syft](https://github.com/anchore/syft) 가 static lib 내부 scan 에 안됌. 따라서 다음과 같은 작업을 수행하는 bat를 만들어 SBOM 생성
+
+- 이 경우 [syft](https://github.com/anchore/syft) 가 static lib 내부 scan 에 안됌. 따라서 다음과 같은 작업을 수행하는 bat를 만들어 SBOM 생성
+- package manager 를 사용 할 때는 [syft](https://github.com/anchore/syft) 가 scan 가능 한 것으로 사용.
 
 ## 생성 순서
 
