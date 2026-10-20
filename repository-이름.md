@@ -1,4 +1,5 @@
-# Elpusk github repository
+# 기존 Elpusk github repository
+새로운 작업에 사용 금지
 
 ## naming rule.
 
