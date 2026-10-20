@@ -1,13 +1,7 @@
 안녕하세요. 엘퍼스크입니다.
 
 항목
-*  작업 순서.
-   1. elpusk 계정으로 github 에 repository 추가. **readme.md 추가 필수.**
-   2. 생성된 repository 에 작업자들을 collaborator 로 추가.
-   3. collaborator 계정으로 local 에 clone 후, 작업 시작.
-   4. 작업 후, add , commit, push 해서 github 에 변경 사항 기록.(변경 내용 및 중요한 사항은 readme.md 에도 추가.)
-*  github 
-   1. [[repository 이름]] 정하는 규칙.
+*  [[새로운 작업을 위한 저장소]]
 *  장비 
    1. [[중요한 정보 입력 기기]] (핀패드) 추천 기능.
 *  JavaScript
